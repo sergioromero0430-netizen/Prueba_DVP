@@ -1,0 +1,23 @@
+{
+  "name": "opencart-automation",
+  "version": "1.0.0",
+  "description": "Automation testing for OpenCart",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:with-pdf": "npx playwright test --headed && node generate-pdf-report.js",
+    "generate-pdf": "node generate-pdf-report.js",
+    "show-report": "npx playwright show-report"
+  },
+  "keywords": ["playwright", "automation", "opencart"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@playwright/test": "^1.40.0",
+    "pdfkit": "^0.13.0"
+  },
+  "devDependencies": {
+    "fs-extra": "^11.1.1"
+  }
+}

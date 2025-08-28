@@ -1,0 +1,258 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\Dell\\Desktop\\opencart-automation\\playwright.config.js",
+    "rootDir": "C:/Users/Dell/Desktop/opencart-automation/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "reports/html-report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/json-report/test-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Users/Dell/Desktop/opencart-automation/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/Dell/Desktop/opencart-automation/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "opencart-critical-flows.spec.js",
+      "file": "opencart-critical-flows.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Completar flujos críticos de OpenCart",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 40448,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "URL después del registro: https://opencart.abstracta.us/index.php?route=account/success\n"
+                    },
+                    {
+                      "text": " Registro exitoso - Redirección a página de éxito\n"
+                    },
+                    {
+                      "text": "Enlace Forgotten Password encontrado: \u001b[33mtrue\u001b[39m\n"
+                    },
+                    {
+                      "text": "Texto del enlace: Password\n"
+                    },
+                    {
+                      "text": "URL del enlace: https://opencart.abstracta.us:443/index.php?route=account/password\n"
+                    },
+                    {
+                      "text": "URL después del clic: https://opencart.abstracta.us/index.php?route=account/password\n"
+                    },
+                    {
+                      "text": "Título de la página: Change Password\n"
+                    },
+                    {
+                      "text": " Estamos en la página de cambio de contraseña\n"
+                    },
+                    {
+                      "text": "Inputs encontrados en la página:\n"
+                    },
+                    {
+                      "text": "- Input: id=null, type=hidden, name=code, placeholder=null\n"
+                    },
+                    {
+                      "text": "- Input: id=null, type=hidden, name=redirect, placeholder=null\n"
+                    },
+                    {
+                      "text": "- Input: id=null, type=text, name=search, placeholder=Search\n"
+                    },
+                    {
+                      "text": "- Input: id=input-password, type=password, name=password, placeholder=Password\n"
+                    },
+                    {
+                      "text": "- Input: id=input-confirm, type=password, name=confirm, placeholder=Password Confirm\n"
+                    },
+                    {
+                      "text": "- Input: id=null, type=submit, name=null, placeholder=null\n"
+                    },
+                    {
+                      "text": "Campo password encontrado con CSS: \u001b[33mtrue\u001b[39m\n"
+                    },
+                    {
+                      "text": "Campo confirmación encontrado con CSS: \u001b[33mtrue\u001b[39m\n"
+                    },
+                    {
+                      "text": " Campos de contraseña encontrados. Intentando llenarlos...\n"
+                    },
+                    {
+                      "text": " Campos llenados\n"
+                    },
+                    {
+                      "text": " Botón encontrado: //*[@id=\"content\"]/form/div/div[2]/input\n"
+                    },
+                    {
+                      "text": " Botón Continue clickeado\n"
+                    },
+                    {
+                      "text": "URL después del cambio: https://opencart.abstracta.us/index.php?route=account/account\n"
+                    },
+                    {
+                      "text": " No se redirigió a página de éxito. URL actual: https://opencart.abstracta.us/index.php?route=account/account\n"
+                    },
+                    {
+                      "text": "Mensaje encontrado:  Success: Your password has been successfully updated.\n"
+                    },
+                    {
+                      "text": "Intentando eliminar producto: MacBook Pro\n"
+                    },
+                    {
+                      "text": "Producto MacBook Pro eliminado exitosamente\n"
+                    },
+                    {
+                      "text": "Actualizando cantidad de Samsung Galaxy Tab a 2\n"
+                    },
+                    {
+                      "text": "Cantidad de Samsung Galaxy Tab actualizada exitosamente\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Completar registro de usuario",
+                      "duration": 9613
+                    },
+                    {
+                      "title": "Validar inicio de sesión",
+                      "duration": 1955
+                    },
+                    {
+                      "title": "Probar restablecimiento de contraseña",
+                      "duration": 9139
+                    },
+                    {
+                      "title": "Navegar a Laptops & Notebooks",
+                      "duration": 2568
+                    },
+                    {
+                      "title": "Agregar MacBook Pro al carrito",
+                      "duration": 460
+                    },
+                    {
+                      "title": "Buscar y agregar Samsung Galaxy Tablet",
+                      "duration": 1376
+                    },
+                    {
+                      "title": "Eliminar MacBook Pro del carrito",
+                      "duration": 2922
+                    },
+                    {
+                      "title": "Agregar otra unidad de Samsung Galaxy Tablet",
+                      "duration": 2837
+                    },
+                    {
+                      "title": "Completar proceso de compra",
+                      "duration": 6096
+                    }
+                  ],
+                  "startTime": "2025-08-27T19:08:05.311Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Dell\\Desktop\\opencart-automation\\test-results\\opencart-critical-flows-Co-4709a-flujos-críticos-de-OpenCart-chromium\\test-finished-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\Dell\\Desktop\\opencart-automation\\test-results\\opencart-critical-flows-Co-4709a-flujos-críticos-de-OpenCart-chromium\\video.webm"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Dell\\Desktop\\opencart-automation\\test-results\\opencart-critical-flows-Co-4709a-flujos-críticos-de-OpenCart-chromium\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "300493311adfb103a82b-c341fe7e62e22505cd7b",
+          "file": "opencart-critical-flows.spec.js",
+          "line": 24,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-08-27T19:08:04.042Z",
+    "duration": 44833.572,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

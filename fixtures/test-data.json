@@ -1,0 +1,25 @@
+{
+  "user": {
+    "firstName": "Juan",
+    "lastName": "Perez",
+    "email": "juan.perez",
+    "telephone": "1234567890",
+    "password": "Test1234",
+    "confirmPassword": "Test1234",
+    "newsletter": true
+  },
+  "products": {
+    "laptop": "MacBook Pro",
+    "tablet": "Samsung Galaxy Tab"
+  },
+  "address": {
+    "firstName": "Juan",
+    "lastName": "Perez",
+    "company": "Mi Empresa",
+    "address1": "Calle Falsa 123",
+    "city": "Ciudad",
+    "postcode": "12345",
+    "country": "United States",
+    "region": "Alabama"
+  }
+}
